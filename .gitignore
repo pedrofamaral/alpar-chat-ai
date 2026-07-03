@@ -1,0 +1,6 @@
+.env
+node_modules/
+uploads/
+conversations/
+.system-prompt-*.txt
+.system-prompt.txt

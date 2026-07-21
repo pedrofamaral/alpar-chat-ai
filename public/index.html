@@ -36,7 +36,10 @@
     }
     .header-left { display: flex; align-items: center; gap: 14px; }
     .logo-wrapper { padding: 5px 10px; display: flex; align-items: center; }
-    .logo-svg { height: 160px; width: auto; display: block; }
+    /* O logo tem 160px num header de 56px: ele transborda por cima do topo da
+       sidebar e, com o z-index:10 do header, engolia o clique do botão "+ Nova".
+       pointer-events:none deixa o clique atravessar sem mudar nada visualmente. */
+    .logo-svg { height: 160px; width: auto; display: block; pointer-events: none; }
     .header-divider { width: 1px; height: 22px; background: rgba(255,255,255,0.2); }
     .header-title { color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 500; }
     .header-right { display: flex; align-items: center; gap: 12px; position: relative; }
